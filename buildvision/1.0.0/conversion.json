@@ -1,0 +1,14 @@
+{
+  "source": {
+    "path": "upstream/buildvision-hazards-v0.3.onnx",
+    "sha256": "55f4dd2f53158eac4ff093d938b9fbda80c99454a03672145bbc36f539988249"
+  },
+  "rknn": {
+    "target_platform": "rk3588",
+    "disable_rules": ["seperate_conv_rs_split"],
+    "do_quantization": false
+  },
+  "input_shape": [1, 3, 640, 640],
+  "original_output_shape": [1, 18, 8400],
+  "output_unsqueeze_axis": 2
+}

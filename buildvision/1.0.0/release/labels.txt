@@ -1,0 +1,14 @@
+person
+hardhat
+no-hardhat
+safety vest
+no-safety vest
+no-mask
+gloves
+safety shoes
+excavator
+wheel loader
+dump truck
+goggles
+no-goggles
+no-gloves
